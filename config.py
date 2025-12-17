@@ -1,0 +1,4 @@
+# Thresholds (tunable, explicit)
+OC_ACT_THRESHOLD = 0.75
+IR_HIGH_THRESHOLD = 0.6
+COM_FAILURE_THRESHOLD = 0.6
